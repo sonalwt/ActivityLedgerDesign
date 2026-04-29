@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --tooltip-bg: #ffffff;
+    --tooltip-border: #e2e8f0;
+    --tooltip-text: #1e293b;
+    --chart-grid: #e2e8f0;
+    --chart-axis: #64748b;
+  }
+
+  .dark {
+    color-scheme: dark;
+    --tooltip-bg: #0f172a;
+    --tooltip-border: #1e293b;
+    --tooltip-text: #f1f5f9;
+    --chart-grid: #1e293b;
+    --chart-axis: #94a3b8;
+  }
+}
